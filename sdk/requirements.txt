@@ -1,0 +1,3 @@
+flask
+bursapay-sdk
+python-dotenv
